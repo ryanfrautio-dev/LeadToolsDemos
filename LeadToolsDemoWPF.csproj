@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Leadtools.Jpeg2000" Version="23.0.0.5" />
+    <PackageReference Include="Leadtools.Medical.Viewer.WinForms" Version="23.0.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="lic\LEADTOOLS.lic">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+	<None Update="lic\LEADTOOLS.lic.key">
+	  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	</None>	  
+  </ItemGroup>
+
+</Project>
